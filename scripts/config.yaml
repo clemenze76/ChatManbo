@@ -1,0 +1,7 @@
+chat_root_model_path: ./model_file/chat_model/Qwen2.5-0.5B-instruct
+chat_lora_model_path: ./model_file/chat_model/qwen2.5-0.5B-lora-checkpoint/checkpoint-48464
+
+sentiment_model_path: ./model_file/sentiment_model/multilingual-sentiment-analysis
+
+max_new_token: 1024
+max_conversation_turns: 10
